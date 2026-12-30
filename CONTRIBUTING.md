@@ -5,8 +5,8 @@ any size is welcome: a bug report, a test on your PC, a fix, or taking over a wh
 
 ## Where to talk
 
-- **[Discussions](https://github.com/Stink-O/orbital-laser/discussions):** questions, ideas, and "I'd like to work on X".
-- **[Issues](https://github.com/Stink-O/orbital-laser/issues):** bugs and concrete tasks. Say on the issue that you're
+- **[Discussions](https://github.com/horizon-rust/orbital-laser/discussions):** questions, ideas, and "I'd like to work on X".
+- **[Issues](https://github.com/horizon-rust/orbital-laser/issues):** bugs and concrete tasks. Say on the issue that you're
   taking one, so two people don't do the same work.
 - **Pull requests:** welcome, including small ones and drafts.
 
