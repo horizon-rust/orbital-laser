@@ -1,10 +1,9 @@
 # Notes for AI agents
 
-You've been asked to set up or work on **Orbital Laser**, a mod for [Horizon](https://github.com/ludovic111/horizon) (the
+You've been asked to set up or work on **Orbital Laser**, a mod for [Horizon](https://github.com/horizon-rust/horizon) (the
 Rust rewrite of Minecraft Java). It runs on a Horizon fork that adds the mod capabilities it needs:
 [Stink-O/horizon, branch `mod-api-input-ui-render-world`](https://github.com/Stink-O/horizon/tree/mod-api-input-ui-render-world).
-The README is the user-facing guide and the full copy-paste setup prompt is in
-[README.md](README.md#set-it-up-with-an-ai-agent). This file is the short, factual version for you.
+The README is the user-facing guide ([README.md](README.md)). This file is the short, factual version for you.
 
 ## Ground rules
 
@@ -18,7 +17,7 @@ The README is the user-facing guide and the full copy-paste setup prompt is in
   up to a minute after the strike. Only fire them in a
   throwaway world, and ask the user before the first strike with terrain damage on. `/orbital terrain off` (or the
   wheel's centre) makes strikes light and sound only.
-- **Minecraft is not part of this repo.** Horizon's prepared resources come from the user's own Minecraft Java 26.3
+- **Minecraft is not part of this repo.** Horizon's prepared resources come from the user's own Minecraft Java 26.4.1
   (`horizon-prepare`). Don't download, bundle, fake or work around it.
 - **Stock Horizon can't run the mod.** It needs the fork's build: a Linux x86-64 download on the fork's releases, or
   `cargo build --release -p horizon-client --features mods` in the fork elsewhere (ask first: it takes a while).
@@ -51,7 +50,7 @@ R (or right-clicking the Orbital Remote) opens the laser wheel; holding right-cl
 under a second fires. Rebind R in Options > Controls > Key Binds.
 
 `play.sh` finds things through `HORIZON_ORBITAL` (the folder with the fork's `horizon-client` and `horizon-ctl`; default
-`~/horizon-orbital`), `HORIZON_RESOURCES` (prepared resources; default `.local/horizon-client/26.3` beside the build)
+`~/horizon-orbital`), `HORIZON_RESOURCES` (prepared resources; default `.local/horizon-client/26.4.1` beside the build)
 and `HORIZON_HOME` (the game folder; default `~/.local/share/horizon`).
 
 The game's control tool works on this build too: `horizon-ctl state`, `horizon-ctl command "orbital give"`,
